@@ -1,0 +1,39 @@
+model_config: configs/model_yolo11n.yaml
+data_yaml: data/stage3/data.yaml
+manifest: data/stage3/annotation_manifest.csv
+
+seed: 42
+imgszs:
+  - 640
+  - 416
+  - 320
+epochs: 100
+batch: 16
+patience: 25
+workers: 4
+device: auto
+project: outputs/ml
+run_name: banknote_yolo11n
+
+augmentation:
+  degrees: 180
+  translate: 0.10
+  scale: 0.40
+  fliplr: 0.50
+  flipud: 0.50
+  hsv_h: 0.015
+  hsv_s: 0.50
+  hsv_v: 0.35
+  perspective: 0.0005
+  shear: 2.0
+  mosaic: 0.5
+  close_mosaic: 10
+
+evaluation:
+  iou_match: 0.50
+  metric_confidence_threshold: 0.40
+  metric_iou_threshold: 0.50
+  provisional_confidence_threshold: 0.40
+  max_known_false_reject: 0.05
+  ood_dev_dir: data/ood_dev
+  ood_test_dir: data/ood_test

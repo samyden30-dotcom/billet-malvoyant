@@ -1,0 +1,8 @@
+task: detect
+weights: yolo11n.pt
+names:
+  0: FC
+  1: USD
+
+# The detector recognizes known currencies only. INCONNU is produced by the
+# calibrated rejection rule, not by an untrained third detection class.

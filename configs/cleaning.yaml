@@ -1,0 +1,16 @@
+seed: 42
+
+raw_fac_dir: projet_fac
+audit_csv: data/interim/audit_inventory.csv
+converted_dir: data/interim/converted
+clean_dir: data/dataset_clean
+report_dir: data/cleaning
+
+duplicate_method: sha256
+blur_method: laplacian
+blur_threshold: 50
+series_window_seconds: 120
+
+contact_sheet_columns: 4
+contact_sheet_thumb_width: 320
+contact_sheet_thumb_height: 240

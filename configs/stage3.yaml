@@ -1,0 +1,12 @@
+clean_metadata: data/cleaning/cleaning_metadata.csv
+approved_output: data/dataset_clean
+output_dir: data/stage3
+
+seed: 42
+train_ratio: 0.70
+val_ratio: 0.15
+test_ratio: 0.15
+
+classes:
+  - FC
+  - USD

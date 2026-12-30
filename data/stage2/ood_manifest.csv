@@ -1,0 +1,4 @@
+currency,path,role,review_status,source_note
+ZAR,data/ood_dev/ZAR,threshold_calibration,pending,Use licensed/original lots; do not duplicate test lots.
+ZMW,data/ood_test/ZMW,test_only,pending,Keep this currency and physical lots out of development.
+EUR,data/ood_dev/EUR,threshold_calibration,pending,Use licensed/original lots; do not duplicate test lots.

@@ -1,0 +1,31 @@
+clean_metadata: data/cleaning/cleaning_metadata.csv
+approved_output: data/dataset_clean
+output_dir: data/stage2
+
+known_categories:
+  - 50FC
+  - 100FC
+  - 200FC
+  - 500FC
+  - 1000FC
+  - 5000FC
+  - 10000FC
+  - 20000FC
+  - 1USD
+  - 5USD
+  - 10USD
+  - 20USD
+  - 50USD
+  - 100USD
+
+ood_raw_dir: data/ood_raw
+ood_dev_dir: data/ood_dev
+ood_test_dir: data/ood_test
+
+ood_categories:
+  - ZAR
+  - ZMW
+  - EUR
+
+ood_test_only_categories:
+  - ZMW

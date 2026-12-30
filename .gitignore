@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Training and generated data
+ml/runs/
+ml/exports/
+data/dataset_clean/
+
+# OS files
+.DS_Store
+Thumbs.db
